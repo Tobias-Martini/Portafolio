@@ -1,7 +1,5 @@
 
-/*==============================
-        TOAST BIENVENIDA
-==============================*/
+
 
 document.addEventListener("DOMContentLoaded", () => {
 
@@ -22,9 +20,9 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
-/*==============================
+/*
         CAMBIO DE TEMA
-==============================*/
+*/
 
 const themeButton = document.getElementById("themeButton");
 
@@ -64,9 +62,9 @@ themeButton.addEventListener("click",()=>{
 });
 
 
-/*==============================
+/*
         NAVBAR
-==============================*/
+*/
 
 const navbar = document.getElementById("navbar");
 
@@ -87,9 +85,9 @@ window.addEventListener("scroll",()=>{
 });
 
 
-/*==============================
+/*
       BOTON SUBIR
-==============================*/
+*/
 
 const scrollButton =
 document.getElementById("scrollTop");
@@ -123,9 +121,9 @@ scrollButton.addEventListener("click",()=>{
 });
 
 
-/*==============================
+/*
         FECHA Y HORA
-==============================*/
+*/
 
 const fechaHora =
 document.getElementById("fechaHora");

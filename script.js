@@ -207,3 +207,22 @@ formulario.addEventListener("submit",(e)=>{
 });
 
 
+const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+
+const menu = document.getElementById("menu");
+
+const bsCollapse = new bootstrap.Collapse(menu, {
+    toggle: false
+});
+
+navLinks.forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        if (window.innerWidth < 992) {
+            bsCollapse.hide();
+        }
+
+    });
+
+});

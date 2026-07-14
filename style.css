@@ -304,3 +304,23 @@ body::after{
     margin-right:6px;
 
 }
+
+#scrollTop{
+
+    position: fixed;
+
+    bottom: 25px;
+
+    right: 25px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    display: none;
+
+    z-index: 999;
+
+}

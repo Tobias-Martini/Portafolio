@@ -1,6 +1,3 @@
-/*====================================
-        TOBIAS MARTINI PORTAFOLIO
-====================================*/
 
 /*==============================
         TOAST BIENVENIDA
@@ -147,82 +144,4 @@ setInterval(actualizarFecha,1000);
 actualizarFecha();
 
 
-/*==============================
-        VALIDACION
-==============================*/
 
-const formulario =
-document.getElementById("contactForm");
-
-formulario.addEventListener("submit",(e)=>{
-
-    e.preventDefault();
-
-    const nombre =
-    document.getElementById("nombre");
-
-    const correo =
-    document.getElementById("correo");
-
-    const mensaje =
-    document.getElementById("mensaje");
-
-    if(nombre.value.trim().length < 3){
-
-        alert("Ingrese un nombre válido.");
-
-        nombre.focus();
-
-        return;
-
-    }
-
-    const email =
-    /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    if(!email.test(correo.value)){
-
-        alert("Ingrese un correo válido.");
-
-        correo.focus();
-
-        return;
-
-    }
-
-    if(mensaje.value.trim().length < 10){
-
-        alert("El mensaje es demasiado corto.");
-
-        mensaje.focus();
-
-        return;
-
-    }
-
-    alert("Mensaje enviado correctamente.");
-
-    formulario.reset();
-
-});
-
-
-const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
-
-const menu = document.getElementById("menu");
-
-const bsCollapse = new bootstrap.Collapse(menu, {
-    toggle: false
-});
-
-navLinks.forEach(link => {
-
-    link.addEventListener("click", () => {
-
-        if (window.innerWidth < 992) {
-            bsCollapse.hide();
-        }
-
-    });
-
-});
